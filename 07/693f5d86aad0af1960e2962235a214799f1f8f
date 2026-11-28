@@ -1,0 +1,14 @@
+src/data.js
+  h_96601fd7b36d3b 115-116,142-143,239-240,295-296,331-332,378-379,414-415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "07693f5d86aad0af1960e2962235a214799f1f8f",
+  "prompts": {},
+  "humans": {
+    "h_96601fd7b36d3b": {
+      "author": "谨欣 <echo.cmy@antgroup.com>"
+    }
+  }
+}
