@@ -2,6 +2,7 @@ import { useState, useMemo, useEffect, useRef } from 'react'
 import { conferenceInfo, ticketBuyUrl, getActiveTicketTier, getCountdown, getUrgencyLevel, pad2 } from '../../data.js'
 import ShaderCanvas from './ShaderCanvas.jsx'
 import HeroCursor from './HeroCursor.jsx'
+import SurveyCard from './SurveyCard.jsx'
 import styles from './HeroBanner.module.css'
 
 const titleParts = [conferenceInfo.title.slice(0, 6), conferenceInfo.title.slice(6)]
@@ -82,9 +83,11 @@ export default function HeroBanner() {
             <span className={styles['btn-label']}>参会指南</span>
           </a>
           <p className={styles['hero-date']}><span className={styles['date-loc']}>杭州 · 蚂蚁 A 空间</span><span className={styles['date-sep']}> / </span>{conferenceInfo.date}</p>
+          <SurveyCard className={styles['survey-inline']} />
         </div>
       </div>
 
+      <SurveyCard className={styles['survey-corner']} />
       <button className={styles['hero-scroll-hint']} data-hero-scroll type="button" onClick={() => scrollTo('agenda')} onContextMenu={onControlContextMenu}>
         <span>向下滚动探索</span>
         <span className={styles['scroll-arrow']} aria-hidden="true" />
