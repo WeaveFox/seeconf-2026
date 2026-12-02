@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react'
-import { pptDownloadUrl } from '../../data.js'
 import styles from './GuideSection.module.css'
 
 const mapDesktop = 'https://mdn.alipayobjects.com/huamei_m96plz/afts/img/0qPGRJO8Ge0AAAAAgCAAAAgADiiDAQFr/original'
@@ -54,14 +53,6 @@ export default function GuideSection() {
             <span className={styles['section-tag']}>GUIDE / 2026</span>
             <h2 className={`section-title ${styles['section-title']}`}>参会指南</h2>
           </div>
-          <a
-            className={styles['ppt-link']}
-            href={pptDownloadUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub 下载 PPT <span aria-hidden="true">↗</span>
-          </a>
         </div>
 
         <div className={styles['guide-layout']}>
