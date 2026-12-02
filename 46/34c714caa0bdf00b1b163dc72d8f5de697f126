@@ -1,0 +1,36 @@
+src/components/home/HeroBanner.jsx
+  s_83d6c6e4a48250::t_37efac81822424 77-92,96-98
+  s_83d6c6e4a48250::t_54caa5aed9b7ea 93-95
+  s_83d6c6e4a48250::t_db5b98e9e1c166 2
+src/components/guide/GuideSection.jsx
+  s_83d6c6e4a48250::t_9df106edd39518 59
+  s_83d6c6e4a48250::t_01cc9b2939d5ec 2
+src/data.js
+  s_83d6c6e4a48250::t_ff936aee02a879 14-15
+src/components/home/HeroBanner.module.css
+  s_83d6c6e4a48250::t_998ff1212c0033 71-73,75-77
+  s_83d6c6e4a48250::t_0eb61502cab844 167,336-342,344
+  s_83d6c6e4a48250::t_d735bbe5f2f12b 96-114
+  s_83d6c6e4a48250::t_c5e945506861b3 150,159-160,164-166
+  s_83d6c6e4a48250::t_7d460a0f34279d 354
+  s_83d6c6e4a48250::t_3ee1316c698dc2 389-391
+  s_83d6c6e4a48250::t_8767e5e60111bb 66,74
+  s_83d6c6e4a48250::t_5f7bdb486d32ee 214-215
+  s_83d6c6e4a48250::t_1b9277cd21eed7 115-120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4634c714caa0bdf00b1b163dc72d8f5de697f126",
+  "prompts": {},
+  "sessions": {
+    "s_83d6c6e4a48250": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "979da461-f62c-442e-af86-dea3fb15e618",
+        "model": "codefuse_official_channel/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "hustcc <i@hust.cc>"
+    }
+  }
+}
