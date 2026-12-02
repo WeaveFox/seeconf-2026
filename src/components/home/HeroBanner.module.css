@@ -63,9 +63,16 @@
 .hero-cta {
   display: inline-flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   margin-top: 38px;
   pointer-events: none;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
 }
 
 .hero-buy-btn {
@@ -84,6 +91,31 @@
   background: #121212;
   transition: all 0.3s;
   pointer-events: auto;
+}
+
+.hero-ppt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 150px;
+  padding: 12px 32px 10px;
+  border: 1px solid #121212;
+  border-radius: 48px;
+  background: rgba(255, 255, 255, 0.4);
+  color: #121212;
+  font-size: clamp(15px, 1.3vw, 20px);
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.3s;
+  pointer-events: auto;
+}
+
+.github-icon {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
 }
 
 .btn-label {
@@ -115,6 +147,7 @@
 }
 
 .hero-buy-btn,
+.hero-ppt-btn,
 .hero-scroll-hint {
   -webkit-tap-highlight-color: transparent;
   -webkit-touch-callout: none;
@@ -123,9 +156,14 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .hero-buy-btn:hover {
+  .hero-buy-btn:hover,
+  .hero-ppt-btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  }
+
+  .hero-ppt-btn:hover {
+    background: rgba(255, 255, 255, 0.8);
   }
 }
 
@@ -173,8 +211,8 @@
   letter-spacing: 0.05vw;
   color: rgba(18, 18, 18, 0.5);
   margin: 0;
-  text-align: center;
-  margin-top: 12px;
+  text-align: left;
+  margin-top: 20px;
 }
 
 .hero-scroll-hint {
@@ -295,9 +333,15 @@
     white-space: nowrap;
   }
 
-  .hero-buy-btn {
+  .hero-actions {
+    gap: 8px;
+  }
+
+  .hero-buy-btn,
+  .hero-ppt-btn {
+    min-width: 0;
     font-size: clamp(14px, 2vw, 22px);
-    padding: 10px 28px 8px;
+    padding: 10px 24px 8px;
   }
 
   .hero-cta {
@@ -307,7 +351,7 @@
   .hero-date {
     font-size: clamp(10px, 1vw, 12px);
     white-space: nowrap;
-    margin-top: 10px;
+    margin-top: 16px;
   }
 
   /* 移动端：显示日期下方的内联卡片，隐藏右下角卡片 */
@@ -342,8 +386,9 @@
     margin-top: 2svh;
   }
 
-  .hero-buy-btn {
-    padding: 8px 28px 6px;
+  .hero-buy-btn,
+  .hero-ppt-btn {
+    padding: 8px 24px 6px;
   }
 
   .hero-date {

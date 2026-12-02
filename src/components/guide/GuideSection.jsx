@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { pptDownloadUrl } from '../../data.js'
 import styles from './GuideSection.module.css'
 
 const mapDesktop = 'https://mdn.alipayobjects.com/huamei_m96plz/afts/img/0qPGRJO8Ge0AAAAAgCAAAAgADiiDAQFr/original'
@@ -55,7 +56,7 @@ export default function GuideSection() {
           </div>
           <a
             className={styles['ppt-link']}
-            href="https://github.com/antgroup/SEEConf"
+            href={pptDownloadUrl}
             target="_blank"
             rel="noopener noreferrer"
           >

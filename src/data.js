@@ -11,6 +11,8 @@ export const conferenceInfo = {
   capacity: '名额有限，先到先得',
 }
 
+export const pptDownloadUrl = 'https://github.com/antgroup/SEEConf'
+
 // 用户问卷调查（仅支持支付宝扫码填写，超过截止时间后组件自动隐藏下线）
 export const surveyConfig = {
   qrImage: 'https://mdn.alipayobjects.com/huamei_m96plz/afts/img/T4SmTr5tCiQAAAAAQFAAAAgADiiDAQFr/original',
