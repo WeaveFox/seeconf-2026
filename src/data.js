@@ -16,8 +16,8 @@ export const surveyConfig = {
   qrImage: 'https://mdn.alipayobjects.com/huamei_m96plz/afts/img/T4SmTr5tCiQAAAAAQFAAAAgADiiDAQFr/original',
   title: '用户问卷调查',
   note: '支付宝扫码填写',
-  deadline: '2026-12-04T12:00:00+08:00',
-  deadlineLabel: '12月4日 12:00 前有效',
+  deadline: '2026-12-02T12:00:00+08:00',
+  deadlineLabel: '12 月 2 日 12:00 前有效',
 }
 
 export const navItems = [
