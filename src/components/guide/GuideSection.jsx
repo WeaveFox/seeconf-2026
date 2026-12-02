@@ -49,8 +49,10 @@ export default function GuideSection() {
     <section id="guide" className={styles.guide}>
       <div className={`container ${styles.guideContainer}`}>
         <div className={styles['section-header']}>
-          <span className={styles['section-tag']}>GUIDE / 2026</span>
-          <h2 className={`section-title ${styles['section-title']}`}>参会指南</h2>
+          <div className={styles['section-heading']}>
+            <span className={styles['section-tag']}>GUIDE / 2026</span>
+            <h2 className={`section-title ${styles['section-title']}`}>参会指南</h2>
+          </div>
         </div>
 
         <div className={styles['guide-layout']}>

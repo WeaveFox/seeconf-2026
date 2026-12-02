@@ -8,8 +8,15 @@
 }
 
 .section-header {
-  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
   margin-bottom: 48px;
+}
+
+.section-heading {
+  text-align: left;
 }
 
 .section-tag {
@@ -195,5 +202,13 @@
 @media (max-width: 480px) {
   .section-title {
     font-size: 30px;
+  }
+
+  .section-tag {
+    font-size: 14px;
+  }
+
+  .section-header {
+    gap: 12px;
   }
 }

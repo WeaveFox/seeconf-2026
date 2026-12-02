@@ -11,13 +11,15 @@ export const conferenceInfo = {
   capacity: '名额有限，先到先得',
 }
 
+export const pptDownloadUrl = 'https://github.com/antgroup/SEEConf'
+
 // 用户问卷调查（仅支持支付宝扫码填写，超过截止时间后组件自动隐藏下线）
 export const surveyConfig = {
   qrImage: 'https://mdn.alipayobjects.com/huamei_m96plz/afts/img/T4SmTr5tCiQAAAAAQFAAAAgADiiDAQFr/original',
   title: '用户问卷调查',
   note: '支付宝扫码填写',
-  deadline: '2026-12-04T12:00:00+08:00',
-  deadlineLabel: '12月4日 12:00 前有效',
+  deadline: '2026-12-02T12:00:00+08:00',
+  deadlineLabel: '12 月 2 日 12:00 前有效',
 }
 
 export const navItems = [
